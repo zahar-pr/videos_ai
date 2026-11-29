@@ -1,0 +1,12 @@
+{"id":"v7-ride","voice":"en-US-AvaMultilingualNeural","rate":"+5%","gap":0.2,
+ "source":"Achten et al., Med Sci Sports Exerc 2002",
+ "lines":[
+  {"t":"She thinks | riding harder | burns more *fat*.","gap":0.14},
+  {"t":"It *doesn't*. | Watch her fuel.","gap":0.3},
+  {"t":"Right now, | she's cruising. | Easy pace, | she could chat | the whole way. | And most of what | her muscles burn | is *fat*.","gap":0.26},
+  {"t":"Now she pushes. | Her heart rate climbs, | and her muscles | start mixing in *sugar*, | because sugar | releases energy | faster.","gap":0.26},
+  {"t":"In lab tests | on cyclists, | fat burning *peaks* | right about here. | A moderate effort, | where talking gets | a little harder.","gap":0.3},
+  {"t":"Then she sprints. | And this | is the surprise. | Fat burning drops | to almost *nothing*. | It's nearly | all sugar now.","gap":0.3},
+  {"t":"So easy rides | aren't lazy. | And hard rides | aren't better. | They just run | on different *fuel*.","gap":0.22},
+  {"t":"Follow, | and next | I'll show you | which one | to *pick*."}
+ ]}
