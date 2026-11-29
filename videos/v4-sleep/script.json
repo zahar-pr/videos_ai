@@ -1,0 +1,14 @@
+{"id":"v4-sleep","voice":"am_fenrir","lang":"en-us","speed":1.0,"gap":0.34,
+ "source":"Xie et al., Science 2013 (mice)",
+ "lines":[
+  {"t":"Your brain | takes out the *trash*. | But only | while you sleep.","gap":0.5},
+  {"t":"During the day, | your brain cells are busy, | and they produce waste. | One of those leftovers | is a protein called | *beta-amyloid*.","say":"During the day, your brain cells are busy, and they produce waste. One of those leftovers is a protein called beta-amyloid."},
+  {"t":"Brain tissue doesn't have | the lymph vessels | the rest of your body uses. | So it runs | a different system.","gap":0.45},
+  {"t":"When you fall | into deep sleep, | the cells shrink a little. | And the space between them | opens up | by around *sixty* percent."},
+  {"t":"Then fluid rushes | through those channels, | and washes | the waste *away*.","gap":0.45},
+  {"t":"Scientists watched this | in mice. | In sleeping brains, | waste cleared | about *twice* as fast | as in awake ones.","gap":0.45},
+  {"t":"It's called | the *glymphatic* system. | Think of it | as a night cleaning crew.","say":"It's called the glim-fattic system. Think of it as a night cleaning crew."},
+  {"t":"Cut the night short, | and the crew | doesn't *finish*.","gap":0.5},
+  {"t":"So sleep | isn't your brain | switching off. | It's your brain | *cleaning up*.","gap":0.45},
+  {"t":"Follow, | and next I'll show you | what one bad night does."}
+ ]}
