@@ -26,7 +26,7 @@ def main(vid):
     for li, ln in enumerate(sc["lines"]):
         disp = ln["t"]; say = ln.get("say") or clean(disp)
         mp3 = os.path.join(d, "_l.mp3"); wav = os.path.join(d, "_l.wav")
-        hw = asyncio.run(synth(say, ln.get("voice", sc["voice"]), ln.get("rate", sc.get("rate", "+0%")), sc.get("pitch", "+0Hz"), mp3))
+        hw = asyncio.run(synth(say, ln.get("voice", sc["voice"]), ln.get("rate", sc.get("rate", "+0%")), ln.get("pitch", sc.get("pitch", "+0Hz")), mp3))
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", mp3, "-ar", str(SR), "-ac", "1", wav], check=True)
         a, _ = sf.read(wav, dtype="float32")
         idx = np.where(np.abs(a) > 0.008)[0]; s0 = max(0, idx[0] - int(0.02 * SR)); e0 = min(len(a), idx[-1] + int(0.05 * SR)); a = a[s0:e0]; off = s0 / SR; dur = len(a) / SR
