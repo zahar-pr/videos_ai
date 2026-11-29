@@ -6,3 +6,5 @@ __pycache__/
 videos/*/audio.wav
 videos/_cast/
 brand/character-reference.png
+videos/*/voice.wav
+videos/_real/
