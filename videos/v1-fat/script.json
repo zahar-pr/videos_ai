@@ -1,0 +1,18 @@
+{"id":"v1-fat","voice":"af_heart","lang":"en-us","speed":1.0,"gap":0.32,
+ "source":"Meerman & Brown, BMJ 2014",
+ "lines":[
+  {"t":"When you lose fat, | where does it *actually* go?","gap":0.45},
+  {"t":"Most people say | it turns into energy. | Or heat. | Or muscle.","gap":0.35},
+  {"t":"Nope. | You *breathe* it out.","gap":0.55},
+  {"t":"Okay, let's follow | one fat molecule.","gap":0.35},
+  {"t":"It's sitting in a fat cell, | basically a tiny *storage* tank."},
+  {"t":"When your body needs fuel, | the cell breaks it down | and releases it | into your blood."},
+  {"t":"It travels to a working muscle, | and goes into the *mitochondria*."},
+  {"t":"There, it gets taken apart, | piece by piece. | And those pieces | are mostly *carbon*."},
+  {"t":"Each carbon grabs oxygen, | and becomes | carbon *dioxide*."},
+  {"t":"Your blood carries it | back to your lungs, | and out it goes.","gap":0.5},
+  {"t":"So if you lose | ten pounds of fat, | about eight and a half | leave as the air | you *exhale*."},
+  {"t":"The rest leaves | as *water*.","gap":0.45},
+  {"t":"And no, | breathing faster | won't speed it up. | Moving more *will*.","gap":0.45},
+  {"t":"Follow, | and next I'll show you | what actually opens | that fat cell."}
+ ]}

@@ -1,0 +1,15 @@
+@font-face{font-family:'Fraunces';src:url('../vendor/fonts/Fraunces.ttf');font-weight:100 900;font-style:normal}
+@font-face{font-family:'Fraunces';src:url('../vendor/fonts/Fraunces-Italic.ttf');font-weight:100 900;font-style:italic}
+@font-face{font-family:'Hanken';src:url('../vendor/fonts/HankenGrotesk.ttf');font-weight:100 900}
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+#stage{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;font-family:'Hanken',sans-serif;-webkit-font-smoothing:antialiased}
+#stage>div{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#bg{z-index:0}#scenes{z-index:1}#notes{z-index:2}#presenter{z-index:3;pointer-events:none}#captions{z-index:4}#logo{z-index:5}
+.scene{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;visibility:hidden}
+.scene svg{position:absolute;left:0;top:0;overflow:visible}
+.cap{position:absolute;left:90px;width:900px;text-align:center;visibility:hidden;line-height:1.16;text-wrap:balance}
+.cap .w{display:inline-block;position:relative;white-space:nowrap;margin:0 .13em;will-change:transform,opacity}
+.cap .w .deco{position:absolute;z-index:-1;pointer-events:none}
+.note{position:absolute;font-size:22px;letter-spacing:.01em;opacity:0;font-weight:500}
+.lbl{font-family:'Hanken';font-weight:700}

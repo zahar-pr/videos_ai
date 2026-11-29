@@ -1,0 +1,8 @@
+.venv/
+models/
+out/
+vendor/
+__pycache__/
+videos/*/audio.wav
+videos/_cast/
+brand/character-reference.png

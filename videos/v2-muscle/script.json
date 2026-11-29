@@ -1,0 +1,54 @@
+{
+ "id": "v2-muscle",
+ "voice": "am_michael",
+ "lang": "en-us",
+ "speed": 1.08,
+ "gap": 0.32,
+ "source": "Phillips et al., Am J Physiol 1997",
+ "lines": [
+  {
+   "t": "Your muscles | don't grow | in the *gym*.",
+   "gap": 0.4
+  },
+  {
+   "t": "They grow | in the forty-eight hours | *after*.",
+   "gap": 0.4
+  },
+  {
+   "t": "Here's the timeline.",
+   "gap": 0.5
+  },
+  {
+   "t": "Hour *zero*. | You lift something heavy, | and the fibers in that muscle | feel tension. | That tension | is the *signal*.",
+   "gap": 0.45
+  },
+  {
+   "t": "Hour *three*. | Inside the fiber, | a switch called mTOR | flips on, | and the cell starts building | new protein. | About *twice* as fast | as normal.",
+   "say": "Hour three. Inside the fiber, a switch called em-tor flips on, and the cell starts building new protein. About twice as fast as normal.",
+   "gap": 0.45
+  },
+  {
+   "t": "Hour *twenty-four*. | You're at home, | doing nothing. | But the building | is still going, | around sixty percent | above baseline.",
+   "gap": 0.4
+  },
+  {
+   "t": "And this is where | the raw material matters: | *amino acids*, | from the protein you eat.",
+   "gap": 0.45
+  },
+  {
+   "t": "Hour *forty-eight*. | It's still running | about a third faster, | and only now | drifting back down.",
+   "gap": 0.5
+  },
+  {
+   "t": "So the workout | was just the *order*. | The rest | was the *delivery*.",
+   "gap": 0.4
+  },
+  {
+   "t": "Train. | Eat enough protein. | Sleep. | Then repeat.",
+   "gap": 0.45
+  },
+  {
+   "t": "Follow, | and next I'll show you | what happens | when you skip the rest."
+  }
+ ]
+}
