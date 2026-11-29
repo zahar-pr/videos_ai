@@ -1,0 +1,15 @@
+{"id":"v5-hunger","voice":"bf_emma","lang":"en-gb","speed":1.0,"gap":0.32,
+ "source":"Sumithran et al., N Engl J Med 2011",
+ "lines":[
+  {"t":"You don't decide | when you're hungry. | Two *hormones* do.","gap":0.45},
+  {"t":"In one corner: | *ghrelin*. | It's made in your stomach, | and its job | is to say: | eat.","say":"In one corner: grellin. It's made in your stomach, and its job is to say: eat."},
+  {"t":"It rises | before a meal, | and drops | right after.","gap":0.45},
+  {"t":"In the other corner: | *leptin*. | It's made by your fat cells, | and it says: | we're good, | we have enough.","gap":0.4},
+  {"t":"Both signals land | in the same spot, | a tiny part of your brain | called the *hypothalamus*."},
+  {"t":"When they're balanced, | you eat when you need to, | and then you stop.","gap":0.5},
+  {"t":"But here's | what tips the scale. | *Losing weight*.","gap":0.4},
+  {"t":"When you drop fat, | your fat cells | make less leptin. | And your stomach | makes more ghrelin.","say":"When you drop fat, your fat cells make less leptin. And your stomach makes more grellin."},
+  {"t":"In one study, | a full *year* | after a diet, | those hormones | still hadn't gone back.","gap":0.5},
+  {"t":"So the hunger you feel | after dieting | isn't weakness. | It's *chemistry*.","gap":0.45},
+  {"t":"Follow, | and next I'll show you | what helps | quiet ghrelin down.","say":"Follow, and next I'll show you what helps quiet grellin down."}
+ ]}

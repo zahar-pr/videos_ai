@@ -10,6 +10,7 @@
 | 2 | [final/02-muscles-grow-after-the-gym.mp4](final/02-muscles-grow-after-the-gym.mp4) | Мышцы растут не в зале, а 48 часов после | Таймлайн: шкала времени и счётчик часов всё время на экране, финал — общий график | Marcus, тёмная бирюзовая тема | Phillips et al., Am J Physiol 1997 |
 | 3 | [final/03-coffee-hides-tiredness.mp4](final/03-coffee-hides-tiredness.mp4) | Кофе не даёт энергию, а прячет усталость | Метафора: рецепторы — стулья, аденозин и кофеин — персонажи; шкала сонливости рядом с ведущей | Nora, тёплая кремово-розовая тема | Fredholm et al., Pharmacol Rev 1999 |
 | 4 | [final/04-your-brain-cleans-itself-at-night.mp4](final/04-your-brain-cleans-itself-at-night.mp4) | Мозг убирает отходы только во сне | Ночная тема на весь экран: клетки сжимаются, каналы открываются, «ночная бригада уборщиков»; сравнение «бодрствует / спит» | Dr. Paul, тёмная ночная тема со звёздами | Xie et al., Science 2013 (мыши) |
+| 5 | [final/05-hunger-is-two-hormones.mp4](final/05-hunger-is-two-hormones.mp4) | Голодом управляют два гормона — грелин и лептин | Дуэль на разделённом экране: два персонажа-маскота, весы, которые перекашивает похудение, календарь «год спустя» | Maya, розово-голубой сплит-экран | Sumithran et al., N Engl J Med 2011 |
 
 ## Как это сделано
 
