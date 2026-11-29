@@ -1,0 +1,53 @@
+{
+ "id": "v3-caffeine",
+ "voice": "af_bella",
+ "lang": "en-us",
+ "speed": 1.0,
+ "gap": 0.32,
+ "source": "Fredholm et al., Pharmacol Rev 1999",
+ "lines": [
+  {
+   "t": "Coffee doesn't | give you *energy*.",
+   "gap": 0.35
+  },
+  {
+   "t": "It just hides | how *tired* you are.",
+   "gap": 0.45
+  },
+  {
+   "t": "Here's the trick.",
+   "gap": 0.45
+  },
+  {
+   "t": "All day, | your brain cells burn fuel, | and leave behind | a molecule called *adenosine*."
+  },
+  {
+   "t": "Adenosine drifts over | and sits down | in its receptors. | Think of them | as *chairs*."
+  },
+  {
+   "t": "The more chairs | get filled, | the *sleepier* you feel.",
+   "gap": 0.5
+  },
+  {
+   "t": "Now, caffeine has | almost the same shape. | So it slides in | and takes the chairs *first*."
+  },
+  {
+   "t": "The adenosine | is still there. | It just has | nowhere to sit. | So you don't *feel* it.",
+   "gap": 0.5
+  },
+  {
+   "t": "But caffeine hangs around. | After about five hours, | *half* of it | is still in your blood."
+  },
+  {
+   "t": "So a coffee | at three in the afternoon | means half a coffee | at *eight*.",
+   "gap": 0.45
+  },
+  {
+   "t": "And when it finally clears, | all that waiting adenosine | sits down at once. | That's the *crash*.",
+   "gap": 0.45
+  },
+  {
+   "t": "Follow, | and next: | the best time | for your first cup."
+  }
+ ]
+}
