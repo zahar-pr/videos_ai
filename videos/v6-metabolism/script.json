@@ -1,0 +1,15 @@
+{"id":"v6-metabolism","voice":"en-US-AndrewNeural","rate":"+9%","gap":0.16,
+ "source":"Pontzer et al., Science 2021",
+ "lines":[
+  {"t":"Your metabolism | did *not* | slow down | at *thirty*.","gap":0.12},
+  {"t":"Or at *forty*. | Or even | at *fifty*.","gap":0.22},
+  {"t":"I know. | Everyone says | it does. | So scientists | actually *checked*.","gap":0.16},
+  {"t":"Six thousand | *people*. | Twenty-nine | *countries*. | Ages from | one week old | to *ninety-five*.","gap":0.2},
+  {"t":"And here's | what they found. | *Four* phases.","gap":0.16},
+  {"t":"*One*. | Babies. | By your first birthday, | you burn calories | about *fifty* percent | faster than an adult, | pound for pound.","gap":0.16},
+  {"t":"*Two*. | From there, | it slows down, | year by year, | until about | age *twenty*.","gap":0.2},
+  {"t":"*Three*. | And this is the part | nobody believes. | From twenty | to sixty? | *Flat*. | Basically | no change.","gap":0.22},
+  {"t":"*Four*. | Only after sixty | does it start | to drop. | And even then, | it's less than | *one* percent | a year.","gap":0.22},
+  {"t":"So if the scale | creeps up | in your thirties, | don't blame | your *metabolism*. | Something else | *changed*.","gap":0.18},
+  {"t":"Follow, | and I'll show you | *what*."}
+ ]}
